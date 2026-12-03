@@ -6,7 +6,7 @@
 
 [![License: EUPL-1.2](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12)
 [![Rust](https://img.shields.io/badge/Rust-2024_Edition-orange.svg)](https://www.rust-lang.org/)
-[![Tests](https://img.shields.io/badge/Tests-61%20passing-brightgreen.svg)](#testing)
+[![Tests](https://img.shields.io/badge/Tests-61%20passing-brightgreen.svg)](#build-and-test)
 
 </div>
 
