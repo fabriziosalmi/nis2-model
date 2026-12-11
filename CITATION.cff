@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+message: "If you use nis2-model in research, benchmarks, or production documentation, please cite it as below."
+title: "nis2-model"
+abstract: "NIS2 Compliance Assistant"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/nis2-model"
+url: "https://github.com/fabriziosalmi/nis2-model"
+license: "EUPL-1.2"
+version: "0.0.17"
+date-released: "2026-05-23"
+keywords:
+  - "compliance"
+  - "cybersecurity"
+  - "nis2"
+  - "rust"
+  - "dora"
+  - "eu-sovereign"
+  - "security-tooling"
+  - "open-source"
